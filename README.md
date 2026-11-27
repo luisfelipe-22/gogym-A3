@@ -133,7 +133,7 @@ O percurso abaixo pode ser reproduzido pela banca. A coluna Situação indica:
 
 ## ▶️ Como acessar e demonstrar
 
-1. Abra o link do projeto no Figma: [GoGYM no Figma](https://www.figma.com/design/NtyWfGdl77u9Xar9efgkEO/Sem-t%C3%ADtulo?node-id=1-3).
+1. Abra o link do projeto no Figma: [GoGYM no Figma](https://www.figma.com/design/NtyWfGdl77u9Xar9efgkEO/Sem-t%C3%ADtulo?node-id=0-1&t=M9ICyK8R1XRLdK71-13).
 2. No canvas, localize a camada "Primeiro projeto a3".
 3. Interaja com o protótipo como em um aplicativo de celular, começando pela tela Entre na sua conta.
 4. Para ver tudo de uma vez, use Ver todas as telas e depois Voltar ao app.
