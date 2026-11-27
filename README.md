@@ -7,15 +7,23 @@
 No arquivo, o protótipo está na camada "Primeiro projeto a3".
 
 ## 🎓 Informações acadêmicas
+## 📋 Informações acadêmicas
 
 | Item | Descrição |
-| --- | --- |
+|---|---|
 | Projeto | GoGYM \| Training Club |
 | Instituição | Universidade Potiguar (UnP) |
 | Unidade | Salgado Filho |
 | Curso | Ciência da Computação |
+| Unidade curricular | Exploração Digital e Fundamentos Tecnológicos |
+| Professor | Erivelton Lima |
 | Período | 2º período |
-| Atividade avaliativa | A3 |
+| Semestre letivo | 2026.2 |
+| Programa | UC NEST |
+| Modalidade | Startup Nest |
+| Atividade avaliativa | Projeto A3 |
+| Versão | MVP |
+| Situação | Protótipo acadêmico desenvolvido no Figma |
 
 ## 📌 Sobre o projeto
 
