@@ -2,7 +2,7 @@
 
 > Treinos, hábitos e conquistas. No seu ritmo.
 
-**[🔗 Abrir o protótipo do GoGYM no Figma](https://www.figma.com/design/NtyWfGdl77u9Xar9efgkEO/Sem-t%C3%ADtulo?node-id=1-3)**
+**[🔗 Abrir o protótipo do GoGYM no Figma](https://www.figma.com/design/NtyWfGdl77u9Xar9efgkEO/Sem-t%C3%ADtulo?node-id=1-3&t=hapSKjtnl3X5qAls-1&code-node-id=1-3)**
 
 No arquivo, o protótipo está na camada "Primeiro projeto a3".
 
