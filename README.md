@@ -22,7 +22,7 @@ No arquivo, o protótipo está na camada "Primeiro projeto a3".
 | Programa | UC NEST |
 | Modalidade | Startup Nest |
 | Atividade avaliativa | Projeto A3 |
-| Versão | MVP |
+| Versão | 1.0.0 MVP |
 | Situação | Protótipo acadêmico desenvolvido no Figma |
 
 ## 📌 Sobre o projeto
